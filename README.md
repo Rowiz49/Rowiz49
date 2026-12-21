@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Software Engineering student at UPM<br>Collaborated extensively with Core Dumped student's association<br>I sometimes make FoundryVTT modules</p>
+<p align="left">Collaborated extensively with Core Dumped student's association<br>I sometimes make FoundryVTT modules</p>
 
 ###
 
